@@ -117,7 +117,9 @@ and what came from WhatsApp, Telegram and other apps.
 
 Glide is on Android too, for the pictures in your phone's gallery: the same months,
 Favourites, Albums, Memories, editor, stickers and collages, with Share and Delete
-for the ones you pick. Edits are saved as a copy, so the original stays as it was.
+for the ones you pick. A picture opens full screen, as in your gallery: swipe for
+the next, pinch or double-tap to zoom, and pull it down to close. Edits are saved
+as a copy, so the original stays as it was.
 
 Glide collects nothing, and your pictures never leave your device. It only goes
 online to ask GitHub whether a newer version is out when it opens, which you can
